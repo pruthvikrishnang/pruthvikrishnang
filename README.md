@@ -1,22 +1,24 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=280&section=header&text=Pruthvi%20Krishna%20N%20G&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=AI%2FML%20Learner%20%7C%20Full%20Stack%20Developer&descAlignY=58&descSize=18&animation=fadeIn" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=280&section=header&text=Pruthvi%20Krishna%20N%20G&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=AI%2FML%20Learner%20%7C%20Preparing%20for%20SDE%20Roles&descAlignY=58&descSize=18&animation=fadeIn" width="100%"/>
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=A78BFA&center=true&vCenter=true&width=900&lines=Building+at+the+intersection+of+AI+%26+Software;AI%2FML+Enthusiast+%7C+Learner+in+Progress;Full-Stack+Developer+%7C+Generative+AI+Explorer;Turning+CGPA+9.2+into+Real-World+Systems" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=A78BFA&center=true&vCenter=true&width=900&lines=Preparing+for+SDE+Roles+%7C+AI+%26+Software+Engineering;Building+LLM+Agents%2C+CLI+Tooling+%26+Full-Stack+Systems;B.Tech+CSE+(AI%2FML)+%7C+9.19+CGPA+%7C+Merit+Scholar;GCP+Arcade+Legend+(157+Badges)+%7C+Open+to+Internships" alt="Typing SVG" />
 </a>
 
 <br/>
 
 <img src="https://img.shields.io/badge/B.Tech%20CSE%20(AIML)-RV%20University-6D28D9?style=for-the-badge&logo=googlescholar&logoColor=white"/>
-<img src="https://img.shields.io/badge/CGPA-9.2%2F10-7C3AED?style=for-the-badge&logo=starship&logoColor=white"/>
+<img src="https://img.shields.io/badge/CGPA-9.19%2F10-7C3AED?style=for-the-badge&logo=starship&logoColor=white"/>
 <img src="https://img.shields.io/badge/Location-Bengaluru%2C%20India-4C1D95?style=for-the-badge&logo=googlemaps&logoColor=white"/>
 
 <br/><br/>
 
+<a href="https://pruthvikrishnang.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-8B5CF6?style=for-the-badge&logo=vercel&logoColor=white"/></a>
 <a href="https://www.linkedin.com/in/pruthvikrishnang/"><img src="https://img.shields.io/badge/LinkedIn-7C3AED?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
 <a href="mailto:pruthvikrishnang3@gmail.com"><img src="https://img.shields.io/badge/Email-6D28D9?style=for-the-badge&logo=gmail&logoColor=white"/></a>
 <a href="https://github.com/pruthvikrishnang"><img src="https://img.shields.io/badge/GitHub-5B21B6?style=for-the-badge&logo=github&logoColor=white"/></a>
+<a href="https://www.kaggle.com/pruthvikrishnang"><img src="https://img.shields.io/badge/Kaggle-4C1D95?style=for-the-badge&logo=kaggle&logoColor=white"/></a>
 
 </div>
 
@@ -27,39 +29,36 @@
 ### 🟣 About Me
 
 ```
+I'm a second-year B.Tech CSE (AI/ML, Finance minor) student at RV University, Bengaluru
+(9.19 CGPA, Merit Scholar Rank 30/56) — currently preparing for Software Development
+Engineering (SDE) roles.
 
-I'm a second-year B.Tech CSE (AI/ML) student at RV University, Bengaluru — engineering
-systems from silicon to software. My work spans full-stack platforms, embedded/IoT
-systems, and applied AI tooling, with a long-term trajectory toward Generative AI and
-Foundation Model engineering.
-
-I care about shipping systems that are fast, private, and dependency-light — Dell Pulse
-runs entirely on-device with zero cloud calls. I approach engineering with a product
-mindset: every project starts with a real inefficiency, not a tutorial.
-
-Currently deepening my LLM/Applied-AI fundamentals while minoring in Finance to bridge
-technical systems with business impact.
-
+I build LLM agents, CLI-native developer workflows, full-stack web & mobile products,
+and ESP32 hardware systems that talk to the web. From shipping a PWA and a cross-platform
+iOS/Android app at early-stage startups to building browser extensions and leakage-free
+sensor ML pipelines, I focus on reliable, privacy-first engineering.
 ```
+
+🌐 **Portfolio:** [pruthvikrishnang.vercel.app](https://pruthvikrishnang.vercel.app/)
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
 **⚙️ Engineering Focus**
-- Full-Stack Web Systems (Node.js / Express / MySQL)
-- Embedded Systems & IoT (RP2040 / NodeMCU / RFID)
-- Applied AI & Generative AI tooling
-- Systems Programming (C / C++ / DSA)
+- Software Development Engineering (SDE) & DSA
+- AI Agents & Context Pipelines (Google ADK 2.0, Gemini)
+- Full-Stack Web & Mobile Systems (Next.js, Node.js, Expo)
+- Applied ML & Embedded IoT (scikit-learn, ESP32, MQTT)
 
 </td>
 <td width="50%" valign="top">
 
 **🎯 Open To**
+- Software Development Engineering (SDE) Roles
+- Full-Stack Development Internships & Roles
+- Research Internships (AI/ML & Systems)
 - Applied AI / LLM Engineering Internships
-- Full-Stack Developer Roles
-- Open-Source Collaboration
-- Research Assistant Opportunities (AI/ML)
 
 </td>
 </tr>
@@ -71,26 +70,27 @@ technical systems with business impact.
 
 **Languages**
 
-<img src="https://skillicons.dev/icons?i=c,cpp,java,javascript,python&theme=dark"/>
+<img src="https://skillicons.dev/icons?i=python,ts,js,c,cpp,java&theme=dark"/>
 
-**Frontend**
+**Frontend & Mobile**
 
-<img src="https://skillicons.dev/icons?i=html,css,js,react&theme=dark"/>
+<img src="https://skillicons.dev/icons?i=nextjs,react,html,css,tailwind&theme=dark"/>
 
 **Backend & Databases**
 
 <img src="https://skillicons.dev/icons?i=nodejs,express,mysql,firebase,sqlite&theme=dark"/>
 
-**Cloud, DevOps & Tooling**
+**Cloud, DevOps & Hardware**
 
-<img src="https://skillicons.dev/icons?i=gcp,azure,git,github,githubactions,vscode,arduino&theme=dark"/>
+<img src="https://skillicons.dev/icons?i=gcp,docker,git,github,githubactions,vscode,arduino&theme=dark"/>
 
 **AI Dev Tools & Agentic CLI**
 
-<img src="https://img.shields.io/badge/Antigravity-8B5CF6?style=for-the-badge&logo=googlegemini&logoColor=white"/>
+<img src="https://img.shields.io/badge/Google%20ADK%202.0-8B5CF6?style=for-the-badge&logo=googlegemini&logoColor=white"/>
 <img src="https://img.shields.io/badge/Claude%20Code-7C3AED?style=for-the-badge&logo=anthropic&logoColor=white"/>
 <img src="https://img.shields.io/badge/OpenCode-6D28D9?style=for-the-badge&logo=gnometerminal&logoColor=white"/>
-<img src="https://img.shields.io/badge/GitHub%20Copilot-5B21B6?style=for-the-badge&logo=githubcopilot&logoColor=white"/>
+<img src="https://img.shields.io/badge/Antigravity-5B21B6?style=for-the-badge&logo=googlegemini&logoColor=white"/>
+<img src="https://img.shields.io/badge/GitHub%20Copilot-4C1D95?style=for-the-badge&logo=githubcopilot&logoColor=white"/>
 
 ---
 
@@ -100,11 +100,11 @@ technical systems with business impact.
 
 | Domain | Proficiency | Details |
 |---|---|---|
-| **Generative AI Fundamentals** | 🟣🟣🟣🟣⚪ | Google Cloud Generative AI Studio, Nasscom Generative AI Literacy |
-| **LLM / Agentic Tooling** | 🟣🟣🟣⚪⚪ | Hands-on with CLI-based agentic dev workflows (OpenCode, Claude Code) |
-| **Applied AI Systems** | 🟣🟣🟣⚪⚪ | On-device intelligent recommendation logic (Dell Pulse health scoring) |
-| **Data Structures for ML** | 🟣🟣🟣🟣⚪ | BST, AVL Trees, Hashing, Sorting, Binary Search |
-| **Cloud AI Platforms** | 🟣🟣🟣⚪⚪ | GCP, Azure AI Fundamentals |
+| **LLM Agents & Multi-Agent Systems** | 🟣🟣🟣🟣⚪ | Google ADK 2.0, Gemini API, graph-based routing & context handoff |
+| **Applied & Sensor ML** | 🟣🟣🟣🟣⚪ | scikit-learn, NumPy, leakage-free CV (1.57% RMSE, R² 0.9986 on 2,205 UCI cycles) |
+| **CLI-First Agentic Workflows** | 🟣🟣🟣🟣⚪ | Claude Code, OpenCode, pytest-backed iteration & diff-driven development |
+| **Cloud AI & Data Platforms** | 🟣🟣🟣🟣⚪ | GCP Arcade Legend Tier (157 badges: Vertex AI, BigQuery, Cloud Run, GKE) |
+| **Data Structures & Algorithms** | 🟣🟣🟣🟣⚪ | Competitive programming (Codequezt #98 / ~10K, CodeCon Top 20 / 500+) |
 
 </div>
 
@@ -112,22 +112,90 @@ technical systems with business impact.
 
 ### 🟣 Featured Projects
 
+> Full project breakdowns, live demos, and role-specific resumes at **[pruthvikrishnang.vercel.app](https://pruthvikrishnang.vercel.app/)**
+
 <details>
-<summary><b>🚀 Dell Pulse — System Health Intelligence Engine</b></summary>
+<summary><b>🧩 Capsule Hub — Cross-LLM Context Handoff Extension (AI Lounge Invite)</b></summary>
 <br/>
 
-A lightweight, on-device system monitoring tool that collects real-time performance data and generates intelligent health scores and recommendations using adaptive baseline logic — with zero cloud dependency.
+A Brave/Chrome browser extension that extracts, structures, and carries conversation context seamlessly across ChatGPT, Claude, Gemini, and DeepSeek so reasoning continuity is never lost.
+
+| Category | Detail |
+|---|---|
+| **Stack** | JavaScript, Chrome Extension API, HTML, CSS, Context Serialization |
+| **Highlight** | Earned an invite to the **AI Lounge** builder community |
+| **Capability** | Serializes goals, constraints, and thread state across 4 LLM interfaces |
+| **Repository** | [github.com/pruthvikrishnang/capsule-hub-extension](https://github.com/pruthvikrishnang/capsule-hub-extension) |
+
+</details>
+
+<details>
+<summary><b>🤖 AI Customer Support Agent — Graph-Based Multi-Agent Workflow</b></summary>
+<br/>
+
+A graph-based multi-agent workflow built with Google ADK 2.0 and Gemini that classifies incoming support queries by intent and routes them to specialized handlers.
+
+| Category | Detail |
+|---|---|
+| **Stack** | Python, Google ADK 2.0, Gemini, Graph Routing |
+| **Architecture** | Graph-based intent classification and specialist agent routing |
+| **Repository** | [github.com/pruthvikrishnang/customer-support-agent](https://github.com/pruthvikrishnang/customer-support-agent) |
+
+</details>
+
+<details>
+<summary><b>⚙️ AI-Driven Hydraulic System Health — Leakage-Free Sensor ML Pipeline</b></summary>
+<br/>
+
+Leakage-free machine learning pipeline predicting industrial cooler degradation across 2,205 UCI multi-sensor cycles, excluding virtual condition labels and shipping with a Streamlit dashboard.
+
+| Category | Detail |
+|---|---|
+| **Stack** | Python, scikit-learn, NumPy, Streamlit, pytest |
+| **Performance** | **1.57% Test RMSE (R² 0.9986)** across 2,205 UCI cycles; cut Ridge CV RMSE by 9.2% |
+| **Quality** | 5-fold cross-validation & Streamlit dashboard backed by 21 unit tests |
+| **Repository** | [github.com/pruthvikrishnang/Hydraulic-System-Health](https://github.com/pruthvikrishnang/Hydraulic-System-Health) |
+
+</details>
+
+<details>
+<summary><b>🚀 Dell Pulse — On-Device System Health Intelligence Engine</b></summary>
+<br/>
+
+A privacy-first, on-device Python & Streamlit monitor that collects real-time CPU, RAM, and disk telemetry and generates adaptive per-machine health scores with zero cloud dependency.
 
 | Category | Detail |
 |---|---|
 | **Stack** | Python, Streamlit, NumPy, psutil |
-| **Scale** | Real-time CPU, RAM, and disk telemetry |
-| **Performance** | Fully on-device, low-latency scoring engine |
-| **Security** | No external data transmission — privacy-first architecture |
-| **Impact** | Actionable system optimization insights without cloud reliance |
+| **Architecture** | Fully on-device adaptive baseline scoring with plain-English recommendations |
 | **Repository** | [github.com/pruthvikrishnang/Dell-Pulse](https://github.com/pruthvikrishnang/Dell-Pulse) |
 
-Engineered to prove that meaningful system intelligence doesn't require a cloud backend — the adaptive baseline logic learns normal usage patterns locally and only surfaces recommendations when genuine anomalies are detected.
+</details>
+
+<details>
+<summary><b>🏠 Smart Home Automation — ESP32 Multi-Sensor Firmware + MQTT PWA (XERJ Corpus Hub Invite)</b></summary>
+<br/>
+
+ESP32 firmware reading MQ2 gas, PIR, DHT11, and LDR sensors paired with a Progressive Web App featuring in-app MQTT broker configuration without hardcoded credentials.
+
+| Category | Detail |
+|---|---|
+| **Stack** | C/C++, ESP32, PWA, MQTT, JavaScript |
+| **Highlight** | Earned **XERJ Corpus Hub Invite** from founder for open-source contribution |
+| **Repository** | [github.com/pruthvikrishnang/Smart_Home_Automation](https://github.com/pruthvikrishnang/Smart_Home_Automation) |
+
+</details>
+
+<details>
+<summary><b>🔋 Battery Guard — Local Python Charge Threshold Utility</b></summary>
+<br/>
+
+A lightweight local Python CLI utility that monitors battery charge thresholds and alerts users to protect long-term laptop battery health with minimal overhead.
+
+| Category | Detail |
+|---|---|
+| **Stack** | Python, System Telemetry |
+| **Repository** | [github.com/pruthvikrishnang/battery-gaurd](https://github.com/pruthvikrishnang/battery-gaurd) |
 
 </details>
 
@@ -135,56 +203,38 @@ Engineered to prove that meaningful system intelligence doesn't require a cloud 
 <summary><b>🌐 FreelanceHub 2.0 — Full-Stack Freelancer Marketplace</b></summary>
 <br/>
 
-A modern, database-driven freelancer marketplace connecting recruiters with skilled freelancers through dynamic discovery, filtering, and real-time frontend-backend integration.
+A database-driven freelancer marketplace connecting recruiters with skilled freelancers through dynamic discovery, filtering, sorting, and project management workflows.
 
 | Category | Detail |
 |---|---|
-| **Stack** | Node.js, Express.js, MySQL, JavaScript |
-| **Scale** | Multi-role marketplace (recruiters + freelancers) |
-| **Performance** | Real-time frontend-backend-database sync |
-| **Security** | Authentication-gated project & profile management |
-| **Impact** | Streamlines freelancer discovery and project matching workflows |
+| **Stack** | Node.js, Express.js, MySQL, JavaScript, HTML/CSS |
 | **Repository** | [github.com/pruthvikrishnang/FreelanceHub-2.0](https://github.com/pruthvikrishnang/FreelanceHub-2.0) |
 
-Built as an extended, production-oriented rework of an earlier freelance platform prototype, with a focus on scalable filtering, sorting, and dynamic search architecture.
-
 </details>
 
 <details>
-<summary><b>📡 Smart RFID-Based Digital Library Transaction System</b></summary>
+<summary><b>🎓 GPA_calci — Zero-Dependency SGPA & CGPA Calculator</b></summary>
 <br/>
 
-An RFID-based Smart Library Management System automating student authentication and book tracking for contactless, real-time issue/return transactions.
+A fast, zero-dependency SGPA and CGPA calculator built in vanilla JavaScript, HTML, and CSS for instant semester GPA checks.
 
 | Category | Detail |
 |---|---|
-| **Stack** | C, Arduino IDE, NodeMCU (ESP8266), MFRC522 RFID, Google Sheets API |
-| **Scale** | Automated authentication + live transaction logging |
-| **Performance** | Real-time, contactless book issue/return with LED status indication |
-| **Security** | Hardware-authenticated student verification via RFID |
-| **Impact** | Eliminates manual errors, improves library operational efficiency |
-| **Repository** | Hardware project — exhibition-selected, no public repository |
-
-A hardware-software integration project bridging embedded systems programming with real-world automation, selected for institutional exhibition.
-
-</details>
-
-<details>
-<summary><b>🎓 GPA_calci — SGPA Calculator</b></summary>
-<br/>
-
-A vanilla JavaScript single-page application delivering an instant, glassmorphic-UI SGPA calculator for students, deployed via GitHub Pages.
-
-| Category | Detail |
-|---|---|
-| **Stack** | HTML, CSS, JavaScript (vanilla) |
-| **Scale** | Lightweight client-side single-page app |
-| **Performance** | Zero-dependency, instant in-browser computation |
-| **Security** | No data persistence — fully client-side, privacy-safe |
-| **Impact** | Actively used utility tool for grade computation |
+| **Stack** | JavaScript, HTML, CSS |
 | **Repository** | [github.com/pruthvikrishnang/GPA_calci](https://github.com/pruthvikrishnang/GPA_calci) |
 
-Designed with a modern glassmorphic interface to make a purely utilitarian tool genuinely pleasant to use.
+</details>
+
+<details>
+<summary><b>📡 RFID Library Automation — Contactless Checkout System (Exhibition Selected)</b></summary>
+<br/>
+
+Contactless NodeMCU (ESP8266) and MFRC522 RFID reader system logging real-time book issue/return transactions to Google Sheets via Apps Script.
+
+| Category | Detail |
+|---|---|
+| **Stack** | C/C++, NodeMCU (ESP8266), MFRC522 RFID, Google Sheets API, Apps Script |
+| **Highlight** | Selected for the **RV University Hardware Exhibition** |
 
 </details>
 
@@ -192,29 +242,38 @@ Designed with a modern glassmorphic interface to make a purely utilitarian tool 
 
 ### 🟣 Experience
 
-**Coding Contest Participant & Round-2 Qualifier** · `CodeCon — RV University`
-`Nov 2025`
-
-Competed in a university-wide coding contest against 500+ participants, clearing Round 1 and finishing in the top 20 through algorithmic problem-solving under time constraints.
-
-- Solved competitive-programming problems across data structures and algorithms
-- Qualified for Round 2 in consecutive semesters, demonstrating consistency
-- Applied optimized, single-pass and in-place algorithmic techniques
-
-`Data Structures` `Algorithms` `Competitive Programming` `C/C++`
+**Developer** · `Early-Stage Startup`
+`Sep 2026 — Present`
+- Building a Progressive Web App (PWA) from scratch with a small product team
+- Built multiple interfaces, pages, and interactive screens from the ground up
+- Shipped end-to-end product features in the startup's initial build phase
 
 ---
 
-**Team Lead — Group Engineering Projects (Hardware & Software)** · `RV University`
+**Developer & Tech Stack Researcher** · `Early-Stage Startup`
+`Jun 2026 — Present`
+- Building a cross-platform iOS and Android application (React Native / Expo)
+- Evaluated and selected the tech stack for each layer of the application
+- Built multiple cross-platform screens and core product features
+
+---
+
+**Operations Core Team Member** · `Iterium Club, RV University`
+`Oct 2026 — Present`
+- Core operations member coordinating logistics, schedules, and cross-team execution for campus club activities
+
+---
+
+**Tech Core Team Member** · `Agent Blazer Club, RV University`
+`Jul 2026 — Present`
+- Core technical contributor supporting club engineering initiatives, technical sessions, tooling, and event execution
+
+---
+
+**Team Lead — Group Engineering Projects** · `RV University`
 `2025 — Present`
-
-Led cross-functional student teams delivering both hardware-integrated and pure-software academic projects, coordinating design, implementation, and testing phases.
-
-- Directed the Smart RFID Library System from concept through exhibition selection
-- Coordinated full-stack development cycles for marketplace and monitoring tools
-- Served as Academic Caption and Sports Team Lead for 2 years each
-
-`Leadership` `Project Management` `Embedded Systems` `Full-Stack Development`
+- Directed the Smart RFID Library System from concept through institutional exhibition selection
+- Coordinated full-stack, ML, and embedded systems academic project cycles
 
 ---
 
@@ -224,12 +283,14 @@ Led cross-functional student teams delivering both hardware-integrated and pure-
 
 | Recognition | Details |
 |---|---|
-| 🏆 **CodeCon Top 20** | Cleared Round 1 among 500+ participants at RV University (Nov 2025) |
-| 🥈 **CareerVerse Rank #30** | Ranked #30 among 15,000+ participants, Naukri Campus Daily Quiz Challenge |
-| 🎯 **Codequezt Rank 98** | Ranked 98 among ~10,000 participants in coding challenge |
-| ⚡ **Circuitrix 3.0 Round 2** | Selected for Round 2 — electronics, circuit design & innovation |
-| 🖥️ **Exhibition Selection** | Smart RFID Library System selected for institutional hardware exhibition |
-| 📈 **9.2 CGPA** | Achieved 9.33 SGPA in Semester 2, B.Tech CSE (AIML) |
+| 🎓 **Merit Scholarship 2025–26** | Ranked **30th of 56** recipients in School of CSE, RV University (**9.19 CGPA**; Sem 1: 9.04, Sem 2: 9.33) |
+| ☁️ **GCP Arcade — Legend Tier** | **120+ points & 157 skill/game badges** across AI & Agents, Data & BigQuery, Cloud & Infra, Security & Ops |
+| 🚀 **Community & Open-Source Invites** | **AI Lounge** builder invite (Capsule Hub) & **XERJ Corpus Hub** founder invite (Smart Home Automation) |
+| 🥈 **Naukri Campus CareerVerse** | **Rank #30** among **15,000+** participants; Gold Performance Scorecard (**Top 1%**) |
+| 🎯 **Naukri Campus Codequezt #29** | **Rank #98** among **~10,000** participants nationwide in a 2-hour coding contest |
+| 🏆 **CodeCon 2025 (RV University)** | **Top 20** among **500+** students; cleared Round 1 in both 1st and 2nd semesters |
+| ⚡ **Circuitrix 3.0 & Exhibition** | Qualified for Round 2 of Circuitrix 3.0; Smart RFID Library System selected for university exhibition |
+| 🏅 **Academic Excellence & Medal** | **95.16%** in Class XII (Deeksha PU College); Academic Captain & Sports Team Lead (2 yrs) |
 
 </div>
 
@@ -237,22 +298,31 @@ Led cross-functional student teams delivering both hardware-integrated and pure-
 
 ### 🟣 Certifications
 
-**Google Cloud**
+**Google Cloud Arcade & Skill Badges (157 Badges — Legend Tier)**
+- Breakdown: **AI & Agents (35)** · **Data & BigQuery (27)** · **Cloud & Infra (33)** · **Security & Ops (25)** · **Arcade Games (37)**
+- Verify: [Google Cloud Skills Boost Profile](https://www.skills.google/public_profiles/ba74db92-3bac-48eb-bcac-817515ef0ac9) · [All 157 Badges on Portfolio](https://pruthvikrishnang.vercel.app/#credentials)
 
-<img src="https://img.shields.io/badge/Introduction%20to%20Generative%20AI%20Studio-8B5CF6?style=flat-square&logo=googlecloud&logoColor=white"/>
-<img src="https://img.shields.io/badge/Google%20Cloud%20Study%20Jam-7C3AED?style=flat-square&logo=googlecloud&logoColor=white"/>
+**AI & LLMs**
 
-**Microsoft Azure**
+<img src="https://img.shields.io/badge/Level%203%3A%20Generative%20AI%20(GCP)-8B5CF6?style=flat-square&logo=googlecloud&logoColor=white"/>
+<img src="https://img.shields.io/badge/5--Day%20AI%20Agents%20(Kaggle%20%26%20Google)-7C3AED?style=flat-square&logo=kaggle&logoColor=white"/>
+<img src="https://img.shields.io/badge/Claude%20Code%20(Analytics%20Vidhya)-6D28D9?style=flat-square&logo=anthropic&logoColor=white"/>
+<img src="https://img.shields.io/badge/Azure%20AI%20Fundamentals-5B21B6?style=flat-square&logo=microsoftazure&logoColor=white"/>
+<img src="https://img.shields.io/badge/Generative%20AI%20Literacy%20(Nasscom)-4C1D95?style=flat-square&logo=nasscom&logoColor=white"/>
+<img src="https://img.shields.io/badge/AI%20Fundamentals%20(SAP%20Learning)-8B5CF6?style=flat-square&logo=sap&logoColor=white"/>
+<img src="https://img.shields.io/badge/LLAMA%20Architecture%20(Scaler)-7C3AED?style=flat-square"/>
+<img src="https://img.shields.io/badge/AI%20for%20Business%20Professionals%20(HP%20LIFE)-6D28D9?style=flat-square"/>
 
-<img src="https://img.shields.io/badge/Azure%20AI%20Fundamentals-6D28D9?style=flat-square&logo=microsoftazure&logoColor=white"/>
+**Cloud, Security & Competitions**
 
-**Nasscom**
-
-<img src="https://img.shields.io/badge/Generative%20AI%20Literacy-5B21B6?style=flat-square&logo=nasscom&logoColor=white"/>
-
-**Industry / Professional**
-
-<img src="https://img.shields.io/badge/AI%20for%20Business%20Professionals-4C1D95?style=flat-square&logo=readdotcv&logoColor=white"/>
+<img src="https://img.shields.io/badge/GCP%20Study%20Jam%20(20%20Badges)-8B5CF6?style=flat-square&logo=googlecloud&logoColor=white"/>
+<img src="https://img.shields.io/badge/API%20Gateway%20Skill%20Badge%20(GCP)-7C3AED?style=flat-square&logo=googlecloud&logoColor=white"/>
+<img src="https://img.shields.io/badge/Deloitte%20Tech%20Job%20Simulation-6D28D9?style=flat-square"/>
+<img src="https://img.shields.io/badge/Computer%20Networking%20(IBM%20SkillsBuild)-5B21B6?style=flat-square"/>
+<img src="https://img.shields.io/badge/Cybersecurity%20Awareness%20(HP%20LIFE)-4C1D95?style=flat-square"/>
+<img src="https://img.shields.io/badge/CareerVerse%20Gold%20Top%201%25-8B5CF6?style=flat-square"/>
+<img src="https://img.shields.io/badge/Codequezt%20%2329%20Rank%20%2398-7C3AED?style=flat-square"/>
+<img src="https://img.shields.io/badge/The%20Hindu%20STEP%20Plus%20(B2%20%2F%208)-6D28D9?style=flat-square"/>
 
 ---
 
@@ -291,22 +361,15 @@ Led cross-functional student teams delivering both hardware-integrated and pure-
 
 ```yaml
 current_focus:
-  learning:
-    - Generative AI & LLM Engineering fundamentals
-    - Foundation Model architecture concepts
-    - Advanced Data Structures & Algorithms
-  building:
-    - GPA_calci enhancements & GitHub Pages deployment
-    - FreelanceHub 2.0 (ongoing full-stack expansion)
-    - Personal portfolio site (Next.js 15 + React Three Fiber)
-  exploring:
-    - Agentic CLI developer workflows
-    - Open-source contribution pipelines
-    - Applied AI tooling on free-tier inference platforms
+  learning_and_preparing:
+    - Preparing for Software Development Engineering (SDE) roles
+    - Data Structures, Algorithms & System Design
+    - Full-stack, cross-platform mobile & applied AI engineering
   open_to:
+    - Full-Stack Development Internships & Roles
+    - Research Internships (AI/ML & Systems)
     - Applied AI / LLM Engineering Internships
-    - Full-Stack Developer Roles
-    - Research Collaboration in AI/ML
+    - Software Development Engineering (SDE) Roles
 ```
 
 ---
@@ -315,9 +378,11 @@ current_focus:
 
 <div align="center">
 
+<a href="https://pruthvikrishnang.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-8B5CF6?style=for-the-badge&logo=vercel&logoColor=white"/></a>
 <a href="mailto:pruthvikrishnang3@gmail.com"><img src="https://img.shields.io/badge/Gmail-6D28D9?style=for-the-badge&logo=gmail&logoColor=white"/></a>
 <a href="https://www.linkedin.com/in/pruthvikrishnang/"><img src="https://img.shields.io/badge/LinkedIn-7C3AED?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
 <a href="https://github.com/pruthvikrishnang"><img src="https://img.shields.io/badge/GitHub-5B21B6?style=for-the-badge&logo=github&logoColor=white"/></a>
+<a href="https://www.kaggle.com/pruthvikrishnang"><img src="https://img.shields.io/badge/Kaggle-4C1D95?style=for-the-badge&logo=kaggle&logoColor=white"/></a>
 
 </div>
 
